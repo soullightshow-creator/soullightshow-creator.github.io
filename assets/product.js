@@ -3,11 +3,25 @@
   const $ = (id) => document.getElementById(id);
   menu();
 
-  getJSON('content/products.json').then((data) => {
+  const params = new URLSearchParams(location.search);
+  const soft = params.get('soft');
+
+  getJSON(soft ? 'content/software.json' : 'content/products.json').then((data) => {
     const list = data.items || data;
-    const id = new URLSearchParams(location.search).get('id');
-    const p = list.find((x, i) => String(x.id || i) === id) || list[0];
-    if (!p) return;
+    const id = soft || params.get('id');
+    const raw = list.find((x, i) => String(x.id || i) === id) || list[0];
+    if (!raw) return;
+    // программа приводится к виду товара, кадры с подписями остаются в shots
+    const shots = soft ? (raw.shots || []) : [];
+    const p = soft ? Object.assign({}, raw, { short: raw.tagline, short_en: raw.tagline_en, images: shots.map((x) => x.image), price: [raw.platform, raw.version && 'v' + raw.version].filter(Boolean).join(' · ') }) : raw;
+    if (soft) {
+      $('pd').classList.add('pd-soft');
+      $('crumbUp').textContent = 'Программы';
+      $('crumbUp').href = 'index.html#software';
+      $('pdCta').textContent = 'Спросить о программе';
+      $('pdTrust').hidden = true;
+      $('pdMoreTitle').textContent = 'Другие программы';
+    }
 
     const name = t(p.name, p.name_en);
     if (window.I18N) window.I18N.setTitle(name + '. SOUL LIGHT', (p.name_en || name) + '. SOUL LIGHT');
@@ -21,9 +35,16 @@
     // галерея
     const images = (p.images || []).map(src);
     const main = $('pdMain'), thumbs = $('pdThumbs');
+    let cur = 0;
+    const ruUi = () => document.documentElement.lang === 'ru';
+    // у кадра программы может быть вариант с русским интерфейсом
+    const shotSrc = (i) => (shots[i] && shots[i].image_ru && ruUi() ? src(shots[i].image_ru) : images[i]);
     const pick = (i) => {
-      main.src = images[i];
+      cur = i;
+      main.src = shotSrc(i);
+      main.onload = () => main.parentElement.classList.toggle('tall', main.naturalHeight > main.naturalWidth);
       main.alt = name;
+      if (shots[i] && shots[i].caption) { $('pdCaption').textContent = t(shots[i].caption, shots[i].caption_en); $('pdCaption').hidden = false; translate(); }
       [...thumbs.children].forEach((b, k) => b.classList.toggle('on', k === i));
     };
     images.forEach((path, i) => {
@@ -37,6 +58,11 @@
       thumbs.append(b);
     });
     if (images.length) pick(0);
+    if (soft) {
+      main.style.cursor = 'zoom-in';
+      main.addEventListener('click', () => window.open(main.src, '_blank', 'noopener'));
+      new MutationObserver(() => { if (shots[cur] && shots[cur].image_ru) main.src = shotSrc(cur); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    }
     if (images.length < 2) thumbs.hidden = true;
 
     // блоки показываются только если заполнены
@@ -67,7 +93,7 @@
 
     // остальные товары
     const others = list.filter((x) => x !== p);
-    if (others.length) $('pdMore').replaceChildren(...others.map((x) => productCard(x, list.indexOf(x))));
+    if (others.length) $('pdMore').replaceChildren(...others.map((x) => (soft ? SL.softCard(x) : productCard(x, list.indexOf(x)))));
     else $('pdMore').closest('section').hidden = true;
 
     translate();

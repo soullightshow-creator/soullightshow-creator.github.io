@@ -93,6 +93,14 @@
     translate();
   }).catch(console.error);
 
+  // программы
+  getJSON('content/software.json').then((data) => {
+    const cards = (data.items || []).map(SL.softCard);
+    document.getElementById('softCards').replaceChildren(...cards);
+    reveal(cards);
+    translate();
+  }).catch(console.error);
+
   // галерея с просмотром
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');

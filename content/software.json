@@ -1,0 +1,630 @@
+{
+  "items": [
+    {
+      "id": "mapper",
+      "name": "Soul Light Mapper",
+      "platform": "Windows",
+      "version": "2.0.0",
+      "tagline": "Световое шоу для LED-костюмов от схемы до готового файла.",
+      "tagline_en": "Design, preview and export light shows for LED costumes in one app.",
+      "text": "Программа для Windows для тех, кто ставит световые шоу в LED-костюмах. В ней размечаются диоды костюмов и реквизита, шоу собирается на таймлайне под музыку и сразу видно на живой 3D-сцене ещё до первой репетиции. Готовое шоу выгружается для контроллеров костюмов или в видео с музыкой.",
+      "text_en": "A Windows app for teams that stage light shows in LED costumes. You map every LED of your costumes and props, build the show on a timeline to music and watch it on a live 3D stage before the first rehearsal. When the show is ready, you export it for the costume controllers or as a video with music.",
+      "features": [
+        {
+          "ru": "Таймлайн с музыкой, метками и своей дорожкой для каждого костюма",
+          "en": "Timeline with the music waveform, markers and a track for every costume"
+        },
+        {
+          "ru": "Больше 100 готовых эффектов с настройкой на лету",
+          "en": "More than 100 ready effects with live settings"
+        },
+        {
+          "ru": "3D-сцена с костюмами, реквизитом, светом на полу и готовыми построениями",
+          "en": "3D stage with costumes, props, floor glow and ready formations"
+        },
+        {
+          "ru": "Видео и фото прямо на костюмах",
+          "en": "Video and photos mapped right onto the costumes"
+        },
+        {
+          "ru": "Хореография из Choreographic LED, костюмы ходят по сцене как в постановке",
+          "en": "Choreography from Choreographic LED, costumes move across the stage as staged"
+        },
+        {
+          "ru": "Выгрузка CSV для контроллеров и видео MP4 с музыкой",
+          "en": "Export to CSV for controllers and to MP4 video with music"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Платформа",
+          "value": "Windows 10 и 11, 64 бита",
+          "name_en": "Platform",
+          "value_en": "Windows 10 and 11, 64-bit"
+        },
+        {
+          "name": "Версия",
+          "value": "2.0.0",
+          "name_en": "Version",
+          "value_en": "2.0.0"
+        },
+        {
+          "name": "Интерфейс",
+          "value": "Русский и английский",
+          "name_en": "Interface",
+          "value_en": "English and Russian"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/mapper-01-main.webp",
+          "caption": "Редактор эффектов с 3D-сценой, музыкой и дорожкой для каждого костюма",
+          "caption_en": "Effects editor with the 3D stage, music and a track for every costume"
+        },
+        {
+          "image": "/assets/img/soft/mapper-03-stage-3d.webp",
+          "caption": "Просмотр шоу в 3D на весь экран",
+          "caption_en": "Full screen 3D preview of the show"
+        },
+        {
+          "image": "/assets/img/soft/mapper-02-timeline.webp",
+          "caption": "Наложенные эффекты на таймлайне и 2D-просмотр диодов",
+          "caption_en": "Overlapping effects on the timeline with the 2D LED preview"
+        },
+        {
+          "image": "/assets/img/soft/mapper-04-formation.webp",
+          "caption": "Построение клином, посохи в руках у танцоров",
+          "caption_en": "Wedge formation with staffs in the dancers' hands"
+        },
+        {
+          "image": "/assets/img/soft/mapper-05-stage-top.webp",
+          "caption": "Построение по кругу с высокой камеры",
+          "caption_en": "Circle formation from a high camera angle"
+        },
+        {
+          "image": "/assets/img/soft/mapper-06-video.webp",
+          "caption": "Один видеоролик сразу на всех костюмах",
+          "caption_en": "One video clip mapped onto all costumes at once"
+        },
+        {
+          "image": "/assets/img/soft/mapper-07-export.webp",
+          "caption": "Выгрузка CSV для контроллеров и видео с музыкой",
+          "caption_en": "Export to CSV for controllers and to video with music"
+        },
+        {
+          "image": "/assets/img/soft/mapper-08-scheme.webp",
+          "caption": "Редактор схемы с костюмами, портами и числом диодов",
+          "caption_en": "Scheme editor with costumes, ports and LED counts"
+        }
+      ],
+      "cover": "/assets/img/soft/mapper-cover.webp"
+    },
+    {
+      "id": "choreographic",
+      "name": "Choreographic LED",
+      "platform": "Android · Windows",
+      "version": "1.1.1",
+      "tagline": "Ставьте световое шоу в телефоне, а не на бумаге.",
+      "tagline_en": "Stage your light show on a phone, not on paper.",
+      "text": "Choreographic LED помогает поставить номер для танцоров в светодиодных костюмах. Расстановки, переходы, свет костюмов и музыка лежат на одной ленте времени, а сцену можно смотреть сверху или в 3D. Готовую хореографию одним файлом вместе с музыкой открывает Soul Light Mapper, где по ней ставятся настоящие эффекты.",
+      "text_en": "Choreographic LED helps you stage a number for dancers in LED costumes. Formations, transitions, costume lighting and music sit on one timeline, and you can view the stage from above or in 3D. The finished choreography goes out as one file with the music, which Soul Light Mapper opens to build the real light effects.",
+      "features": [
+        {
+          "ru": "Расстановки и переходы под музыку на одной ленте времени, со счётом по восьмёркам",
+          "en": "Formations and transitions on one timeline with the music, counted in eights"
+        },
+        {
+          "ru": "Свет каждого костюма и реквизита по секундам, шесть эффектов от ровного света до радуги",
+          "en": "Light for every costume and prop, second by second, with six effects from steady light to rainbow"
+        },
+        {
+          "ru": "3D-вид сцены из зала, сверху, сбоку и под углом",
+          "en": "3D stage view from the audience, from above, from the side and at an angle"
+        },
+        {
+          "ru": "Монтаж музыки прямо в программе: разрезать трек, переставить и повторить куски",
+          "en": "Built-in music editing: cut the track, reorder and repeat pieces, add fades"
+        },
+        {
+          "ru": "Один файл .slchoreo с музыкой для Soul Light Mapper, другого телефона или компьютера",
+          "en": "One .slchoreo file with the music for Soul Light Mapper, another phone or a computer"
+        },
+        {
+          "ru": "Работает без интернета, все хореографии сохраняются одной копией",
+          "en": "Works offline, and all choreographies can be saved into one backup file"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Платформа",
+          "value": "Android 7.0 и новее, Windows 10 и 11",
+          "name_en": "Platform",
+          "value_en": "Android 7.0 or later, Windows 10 and 11"
+        },
+        {
+          "name": "Версия",
+          "value": "1.1.1",
+          "name_en": "Version",
+          "value_en": "1.1.1"
+        },
+        {
+          "name": "Интерфейс",
+          "value": "Русский",
+          "name_en": "Interface",
+          "value_en": "Russian"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/choreographic-01-main.webp",
+          "caption": "Программа для Windows, 3D-сцена и свет всех костюмов на ленте времени",
+          "caption_en": "Windows app, the 3D stage and every costume's light on the timeline"
+        },
+        {
+          "image": "/assets/img/soft/choreographic-02-formation.webp",
+          "caption": "Расстановка Клин, пунктир показывает, откуда пришёл каждый танцор",
+          "caption_en": "The Wedge formation, dashed lines show where each dancer came from"
+        },
+        {
+          "image": "/assets/img/soft/choreographic-03-paths.webp",
+          "caption": "Пути переходов в круг, крайние танцоры идут дугой",
+          "caption_en": "Transition paths into the circle, the outer dancers walk an arc"
+        },
+        {
+          "image": "/assets/img/soft/choreographic-04-light.webp",
+          "caption": "Режим света, каждая группа горит своим цветом",
+          "caption_en": "Light mode, each group glows in its own colour"
+        },
+        {
+          "image": "/assets/img/soft/choreographic-05-3d.webp",
+          "caption": "Финал в 3D, платформа поднимается, костюмы светятся",
+          "caption_en": "The finale in 3D, the platform rises and the costumes glow"
+        },
+        {
+          "image": "/assets/img/soft/choreographic-06-music.webp",
+          "caption": "Монтаж музыки, трек разрезан на три куска",
+          "caption_en": "Music editing, the track is cut into three pieces"
+        },
+        {
+          "image": "/assets/img/soft/choreographic-07-mapper.webp",
+          "caption": "Файл для Soul Light Mapper, хореография вместе с музыкой",
+          "caption_en": "The file for Soul Light Mapper, the choreography together with its music"
+        }
+      ],
+      "cover": "/assets/img/soft/choreographic-cover.webp"
+    },
+    {
+      "id": "soulspin",
+      "name": "SoulSpin",
+      "platform": "Windows",
+      "version": "1.0.0",
+      "tagline": "Световые шоу для светодиодных пои прямо на компьютере.",
+      "tagline_en": "Draw light shows for LED poi on your computer.",
+      "text": "Редактор для Windows для тех, кто крутит светодиодные пои. Шоу собирается из готовых эффектов, своих картинок, текста и рисунков, раскладывается под музыку и отправляется на пои по USB-кабелю или по Wi-Fi. Превью на экране считается той же формулой, что и файл для пои, поэтому показывает ровно то, что будет на линейке.",
+      "text_en": "A Windows editor for performers who spin LED poi. Build a show from ready effects, your own pictures, text and hand-drawn sticks, line it up to music and send it to the poi over a USB cable or Wi-Fi. The preview on screen is computed by the same formula as the file for the poi, so you see exactly what the poi will show.",
+      "features": [
+        {
+          "ru": "41 готовый эффект в каталоге, добавляется в шоу одним нажатием",
+          "en": "41 ready effects in the catalog, added to a show in one click"
+        },
+        {
+          "ru": "Авто-подгонка: картинки и эффекты занимают всю линейку при любом числе диодов до 256",
+          "en": "Auto-Fit: pictures and effects always fill the whole strip, for any LED count up to 256"
+        },
+        {
+          "ru": "Превью вращающихся пои на экране, один в один с пои",
+          "en": "Spinning-poi preview on screen, identical to what the poi will show"
+        },
+        {
+          "ru": "Монтаж шоу под музыку с волной звука, долями и определением темпа",
+          "en": "Show editor under the music with waveform, beats and tempo detection"
+        },
+        {
+          "ru": "Рисование пои по диодам с выбором, как рисунок появляется и гаснет",
+          "en": "Draw a stick LED by LED and set how it lights up and goes out"
+        },
+        {
+          "ru": "Отправка на пои по USB-кабелю или Wi-Fi, обновление прошивки из программы",
+          "en": "Send to the poi by USB cable or Wi-Fi, firmware updates from the program"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Платформа",
+          "value": "Windows 10 и 11",
+          "name_en": "Platform",
+          "value_en": "Windows 10 and 11"
+        },
+        {
+          "name": "Версия",
+          "value": "1.0.0",
+          "name_en": "Version",
+          "value_en": "1.0.0"
+        },
+        {
+          "name": "Интерфейс",
+          "value": "Русский и английский",
+          "name_en": "Interface",
+          "value_en": "English and Russian"
+        },
+        {
+          "name": "Контроллеры",
+          "value": "STM32 (кабель или Wi-Fi через ESP32), RP2040 (кабель)",
+          "name_en": "Controllers",
+          "value_en": "STM32 (cable or Wi-Fi through ESP32), RP2040 (cable)"
+        },
+        {
+          "name": "Ленты",
+          "value": "APA102, SK9822, WS2812, WS2813",
+          "name_en": "LED strips",
+          "value_en": "APA102, SK9822, WS2812, WS2813"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/soulspin-pc-01-main.webp",
+          "caption": "Главное окно: шоу из десяти эффектов и превью вращающихся пои",
+          "caption_en": "The main window: a show of ten effects and the spinning-poi preview"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-pc-02-pov.webp",
+          "caption": "POV-превью: как эффект выглядит на пои в движении",
+          "caption_en": "POV preview: how the effect looks on poi in motion"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-pc-03-catalog.webp",
+          "caption": "Каталог эффектов: добавить в шоу или сразу отправить на пои",
+          "caption_en": "Effect catalog: add effects to the show or send them straight to the poi"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-pc-05-timeline.webp",
+          "caption": "Монтаж: сцены на шкале времени под музыкой с долями",
+          "caption_en": "Show editor: scenes on a time line under the music with beats"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-pc-04-draw.webp",
+          "caption": "Рисовать пои: раскрасить линейку по диодам и задать появление",
+          "caption_en": "Draw poi: colour the stick LED by LED and set how it appears"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-pc-07-text.webp",
+          "caption": "Текстовые сцены: любое слово или имя своим шрифтом и цветом",
+          "caption_en": "Text scenes: any word or name in your font and colours"
+        }
+      ],
+      "cover": "/assets/img/soft/soulspin-pc-cover.webp"
+    },
+    {
+      "id": "soulspin-mobile",
+      "name": "SoulSpin Mobile",
+      "platform": "Android",
+      "version": "1.0.0",
+      "tagline": "Световое шоу для LED-пои прямо в телефоне.",
+      "tagline_en": "Your LED poi show, built and sent from your phone.",
+      "text": "Готовые узоры, фото, текст и рисунок пальцем превращаются в POV-шоу для светодиодных пои. Живое превью показывает, как картинка будет выглядеть при вращении, а готовое шоу уходит на пои по USB-кабелю или Wi-Fi. Приложение для артистов пои и светового шоу, которым нужно менять номер где угодно, без компьютера.",
+      "text_en": "Ready patterns, photos, text and finger drawing turn into a POV light show for LED poi. A live preview shows how the picture will look when the poi spins, and the finished show goes to the poi over a USB cable or Wi-Fi. It is made for poi performers and light show artists who want to change their show anywhere, without a computer.",
+      "features": [
+        {
+          "ru": "Реалистичное POV-превью с паузой, любая правка видна сразу",
+          "en": "Realistic POV preview with a pause, every change is redrawn at once"
+        },
+        {
+          "ru": "43 готовых узора в каталоге, несколько штук в шоу одним нажатием",
+          "en": "43 ready patterns in the catalog, add several to the show in one tap"
+        },
+        {
+          "ru": "Сцены из фото, надпись по кругу или свой рисунок на диодах",
+          "en": "Scenes from photos, text around the circle or your own drawing on the LEDs"
+        },
+        {
+          "ru": "Повторы, скорость, яркость, гамма, цвет и размеры для каждой сцены",
+          "en": "Repeats, speed, brightness, gamma, colour and sizes for every scene"
+        },
+        {
+          "ru": "Вкладка Музыка с темпом и сеткой долей, чтобы подогнать сцены под трек",
+          "en": "Music tab with tempo and beat grid to fit scenes to a track"
+        },
+        {
+          "ru": "Платы STM32 и RP2040, ленты APA102 и WS2813, кабель или Wi-Fi",
+          "en": "STM32 or RP2040 boards, APA102 or WS2813 strips, USB cable or Wi-Fi"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Платформа",
+          "value": "Android",
+          "name_en": "Platform",
+          "value_en": "Android"
+        },
+        {
+          "name": "Версия",
+          "value": "1.0.0",
+          "name_en": "Version",
+          "value_en": "1.0.0"
+        },
+        {
+          "name": "Интерфейс",
+          "value": "Русский и английский",
+          "name_en": "Interface",
+          "value_en": "English and Russian"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/soulspin-mobile-03-catalog.webp",
+          "caption": "Каталог готовых узоров, можно выбрать сразу несколько",
+          "caption_en": "Catalog of ready patterns, pick several at once"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-mobile-04-editor.webp",
+          "caption": "Рисование пои, цвета и градиент прямо по диодам",
+          "caption_en": "Draw the poi, colours and gradient right on the LEDs"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-mobile-05-add-scene.webp",
+          "caption": "Новая сцена из фото, каталога, рисунка или текста",
+          "caption_en": "Add a scene from a photo, the catalog, a drawing or text"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-mobile-06-send.webp",
+          "caption": "Отправка на пои: контроллер, лента и связь в одном окне",
+          "caption_en": "Sending to poi: controller, strip and link in one sheet"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-mobile-08-catalog-ru.webp",
+          "caption": "Каталог на русском",
+          "caption_en": "Catalog in Russian"
+        }
+      ],
+      "cover": "/assets/img/soft/soulspin-mobile-cover.webp"
+    },
+    {
+      "id": "rlk-server",
+      "name": "Soul Light RLK Server",
+      "platform": "Windows",
+      "version": "2.0.0",
+      "tagline": "Всё световое шоу костюмов с одного компьютера, точно под музыку.",
+      "tagline_en": "Runs the whole LED costume show from one computer, in time with the music.",
+      "text": "Программа играет фонограмму и держит все светодиодные костюмы на сцене в такт с ней по Wi-Fi. Каждый костюм виден вживую: связь, заряд, сигнал Wi-Fi, частота кадров и SD-карта. Прошивка, настройки и эффекты уходят в костюмы по Wi-Fi или по кабелю, костюмы разбирать не нужно.",
+      "text_en": "The program plays the soundtrack and keeps every LED costume on stage in sync with it over Wi-Fi. You see each costume live: link, battery, Wi-Fi signal, frame rate and SD card. Firmware, settings and effects go to the costumes over Wi-Fi or a cable, without taking the costumes apart.",
+      "features": [
+        {
+          "ru": "Шоу точно под музыку, пуск с любого места, таймер и стоп в заданное время",
+          "en": "Show in time with the music, play from any moment, timer and stop at a set time"
+        },
+        {
+          "ru": "Каждый костюм вживую: связь, заряд в процентах и вольтах, сигнал Wi-Fi, прошивка",
+          "en": "Every costume live: link, battery in % and volts, Wi-Fi signal, firmware"
+        },
+        {
+          "ru": "Частота кадров каждого костюма во время шоу, 20 или 40 FPS, пропущенные кадры",
+          "en": "Frame rate of each costume during the show, 20 or 40 FPS, skipped frames"
+        },
+        {
+          "ru": "Данные SD-карты из самой карты: производитель, класс, объём, проверка скорости",
+          "en": "SD card details read from the card itself: maker, class, capacity, speed test"
+        },
+        {
+          "ru": "Прошивка, настройки и эффекты по Wi-Fi сразу в несколько костюмов или по кабелю",
+          "en": "Firmware, settings and effects over Wi-Fi for many costumes at once, or over a cable"
+        },
+        {
+          "ru": "Общая яркость всех костюмов, телефон подключается вторым сервером",
+          "en": "Common brightness for all costumes, a phone can join as a second server"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Платформа",
+          "value": "Windows 10 и 11, 64 бита",
+          "name_en": "Platform",
+          "value_en": "Windows 10 and 11, 64-bit"
+        },
+        {
+          "name": "Версия",
+          "value": "2.0.0",
+          "name_en": "Version",
+          "value_en": "2.0.0"
+        },
+        {
+          "name": "Интерфейс",
+          "value": "Русский и английский",
+          "name_en": "Interface",
+          "value_en": "English and Russian"
+        },
+        {
+          "name": "Платы",
+          "value": "ESP32-C3 Super Mini (6 выходов), ESP32-WROOM-32 (12 выходов)",
+          "name_en": "Boards",
+          "value_en": "ESP32-C3 Super Mini (6 outputs), ESP32-WROOM-32 (12 outputs)"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/rlk-pc-02-monitoring.webp",
+          "caption": "Частота кадров каждого костюма и SD-карта костюма во время шоу",
+          "caption_en": "Frame rate of every costume and the costume SD card during the show",
+          "image_ru": "/assets/img/soft/rlk-pc-02-monitoring-ru.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-01-main.webp",
+          "caption": "Идёт шоу: таймер, звуковая дорожка, пять костюмов на связи с зарядом и сигналом",
+          "caption_en": "Show running: timer, waveform, five costumes online with battery and signal",
+          "image_ru": "/assets/img/soft/rlk-pc-01-main-ru.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-03-costume.webp",
+          "caption": "Окно костюма: эффекты, файлы на SD-карте и прошивка по Wi-Fi",
+          "caption_en": "Costume window: effects, SD card files and firmware over Wi-Fi",
+          "image_ru": "/assets/img/soft/rlk-pc-03-costume-ru.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-04-wifi-flashing.webp",
+          "caption": "Прошивка по Wi-Fi, каждому костюму своя прошивка",
+          "caption_en": "Wi-Fi flashing in progress, each costume gets its own firmware",
+          "image_ru": "/assets/img/soft/rlk-pc-04-wifi-flashing-ru.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-05-firmware-update.webp",
+          "caption": "Новейшая прошивка из папки выбрана для костюма со старой версией",
+          "caption_en": "Newest firmware from the folder picked for an outdated costume",
+          "image_ru": "/assets/img/soft/rlk-pc-05-firmware-update-ru.webp"
+        }
+      ],
+      "cover": "/assets/img/soft/rlk-pc-cover.webp"
+    },
+    {
+      "id": "rlk-mobile",
+      "name": "SL RLK Mobile",
+      "platform": "Android",
+      "version": "2.0.0",
+      "tagline": "Пульт светового шоу костюмов в кармане.",
+      "tagline_en": "The LED costume show remote in your pocket.",
+      "text": "Приложение ведёт шоу само или вместе с программой RLK Server на компьютере: играет музыку и держит костюмы в такт с ней по Wi-Fi. Каждый танцор виден вживую, яркость и громкость меняются прямо во время шоу, у каждого костюма видна частота кадров и SD-карта, прошивка обновляется по Wi-Fi с телефона.",
+      "text_en": "The phone app runs the show by itself or together with the RLK Server program on a computer: it plays the music and keeps the costumes in time with it over Wi-Fi. You see every dancer live, change brightness and volume during the show, check each costume's frame rate and SD card and update firmware over Wi-Fi right from the phone.",
+      "features": [
+        {
+          "ru": "Большой пульт: пуск, пауза, стоп, перемотка от 0,1 до 5 с, стоп в заданное время",
+          "en": "Big remote: play, pause, stop, seek by 0.1 s to 5 s, stop at a set time"
+        },
+        {
+          "ru": "Работает само или синхронно с компьютером, телефон идёт за шоу ПК",
+          "en": "Works alone or in sync with the computer, the phone follows the PC show"
+        },
+        {
+          "ru": "Каждый танцор вживую: связь, заряд в процентах и вольтах, сигнал Wi-Fi, прошивка",
+          "en": "Every dancer live: link, battery in % and volts, Wi-Fi signal, firmware"
+        },
+        {
+          "ru": "Частота кадров каждого костюма и данные SD-карты из самой карты",
+          "en": "Frame rate of each costume and SD card details read from the card"
+        },
+        {
+          "ru": "Яркость и громкость музыки большими ползунками, 20 или 40 FPS одним нажатием",
+          "en": "Brightness and music volume on large sliders, 20 or 40 FPS in one tap"
+        },
+        {
+          "ru": "Прошивка, настройки и эффекты по Wi-Fi прямо с телефона",
+          "en": "Firmware, settings and effects over Wi-Fi right from the phone"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Платформа",
+          "value": "Android 7.0 и новее",
+          "name_en": "Platform",
+          "value_en": "Android 7.0 and newer"
+        },
+        {
+          "name": "Версия",
+          "value": "2.0.0",
+          "name_en": "Version",
+          "value_en": "2.0.0"
+        },
+        {
+          "name": "Интерфейс",
+          "value": "Русский",
+          "name_en": "Interface",
+          "value_en": "Russian"
+        },
+        {
+          "name": "Платы",
+          "value": "ESP32-C3 Super Mini, ESP32-WROOM-32 (12 выходов)",
+          "name_en": "Boards",
+          "value_en": "ESP32-C3 Super Mini, ESP32-WROOM-32 (12 outputs)"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/rlk-mobile-01-main.webp",
+          "caption": "Пульт во время шоу: время, кадр, перемотка и кнопки управления",
+          "caption_en": "Remote during the show: time, frame, seek and playback buttons"
+        },
+        {
+          "image": "/assets/img/soft/rlk-mobile-02-dancers.webp",
+          "caption": "Список танцоров: связь, сигнал Wi-Fi, заряд и прошивка каждого костюма",
+          "caption_en": "Dancer list: link, Wi-Fi signal, battery and firmware of every costume"
+        },
+        {
+          "image": "/assets/img/soft/rlk-mobile-03-monitoring.webp",
+          "caption": "Карточка костюма: 40 FPS, интервалы кадров и данные SD-карты",
+          "caption_en": "Costume card: 40 FPS, frame timing and SD card details"
+        },
+        {
+          "image": "/assets/img/soft/rlk-mobile-04-brightness.webp",
+          "caption": "Яркость, громкость музыки и режим 20 или 40 FPS",
+          "caption_en": "Brightness, music volume and 20 or 40 FPS mode"
+        },
+        {
+          "image": "/assets/img/soft/rlk-mobile-05-wifi-flashing.webp",
+          "caption": "Прошивка по Wi-Fi: прошивка, настройки и эффекты каждому костюму",
+          "caption_en": "Wi-Fi flashing: firmware, settings and effects for each costume"
+        }
+      ],
+      "cover": "/assets/img/soft/rlk-mobile-cover.webp"
+    },
+    {
+      "id": "license",
+      "name": "SL License-Generator",
+      "platform": "Windows",
+      "version": "1.0.0",
+      "tagline": "Ваша лицензия. Ваш компьютер. Ваша программа.",
+      "tagline_en": "Your license. Your computer. Your program.",
+      "text": "Каждая программа Soul Light защищена собственной лицензией. Вы присылаете ID устройства из окна лицензии программы и получаете личный файл ключа. Он открывает полную версию только на вашем компьютере и только в той программе, для которой выпущен.",
+      "text_en": "Every Soul Light program is protected by its own license. Send us the device ID shown in the program's license window and you receive a personal key file. It unlocks the full version on your computer only, and only in the program it was issued for.",
+      "features": [
+        {
+          "ru": "Ключ привязан к вашему компьютеру, вашей лицензией не воспользуется никто другой",
+          "en": "The key is bound to your computer, so nobody else can use your license"
+        },
+        {
+          "ru": "Отдельный ключ для каждой программы: Mapper, SoulSpin и RLK Server",
+          "en": "A separate key for each program: Mapper, SoulSpin and RLK Server"
+        },
+        {
+          "ru": "Быстрая выдача, нужен только ID устройства из вашей программы",
+          "en": "Fast delivery. All we need is the device ID from your program"
+        },
+        {
+          "ru": "Активация одним небольшим файлом",
+          "en": "Activation with a single small file"
+        },
+        {
+          "ru": "Без ключа программы работают в ознакомительном режиме, их можно попробовать до покупки",
+          "en": "Without a key the programs run in trial mode, so you can try them before you buy"
+        }
+      ],
+      "specs": [
+        {
+          "name": "Версия",
+          "value": "1.0.0",
+          "name_en": "Version",
+          "value_en": "1.0.0"
+        }
+      ],
+      "shots": [
+        {
+          "image": "/assets/img/soft/license-01-main.webp",
+          "caption": "Выбираем программу, вводим ID устройства и выпускаем ключ одним нажатием",
+          "caption_en": "Choose the program, enter the device ID and issue the key in one click"
+        },
+        {
+          "image": "/assets/img/soft/license-02-programs.webp",
+          "caption": "Один инструмент для всех программ Soul Light",
+          "caption_en": "One tool for every Soul Light program"
+        },
+        {
+          "image": "/assets/img/soft/license-03-issue.webp",
+          "caption": "Ключ готов и сохранён в отдельной папке для этого компьютера",
+          "caption_en": "The key is ready and saved in a personal folder for that computer"
+        },
+        {
+          "image": "/assets/img/soft/license-04-journal-menu.webp",
+          "caption": "Каждый выданный ключ записывается в журнал",
+          "caption_en": "Every issued key is recorded in a journal"
+        }
+      ],
+      "cover": "/assets/img/soft/license-cover.webp"
+    }
+  ]
+}

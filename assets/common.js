@@ -19,6 +19,17 @@ window.SL = (() => {
     return a;
   };
 
+  const softCard = (p) => {
+    const a = el('a', 'card soft');
+    a.href = 'product.html?soft=' + encodeURIComponent(p.id);
+    const img = el('img');
+    img.loading = 'lazy';
+    img.src = src(p.cover || ((p.shots || [])[0] || {}).image);
+    img.alt = p.name;
+    a.append(img, el('span', 'os', p.platform || ''), el('h3', '', p.name), el('p', '', t(p.tagline, p.tagline_en)), el('span', 'link', 'Подробнее'));
+    return a;
+  };
+
   const ICONS = {
     youtube: ['YouTube', '<path d="M23 7.200a3 3 0 0 0-2.100-2.100C19 4.600 12 4.600 12 4.600s-7 0-8.900.500A3 3 0 0 0 1 7.200 31 31 0 0 0 .500 12 31 31 0 0 0 1 16.800a3 3 0 0 0 2.100 2.100c1.900.500 8.900.500 8.900.500s7 0 8.900-.500a3 3 0 0 0 2.100-2.100A31 31 0 0 0 23.500 12 31 31 0 0 0 23 7.200ZM9.700 15.500v-7l6.100 3.500Z"/>'],
     instagram: ['Instagram', '<rect x="3" y="3" width="18" height="18" rx="5.200" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.100" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.400" cy="6.600" r="1.250"/>'],
@@ -52,5 +63,5 @@ window.SL = (() => {
     document.getElementById('year').textContent = new Date().getFullYear();
   };
 
-  return { getJSON, src, t, el, translate, productCard, menu };
+  return { getJSON, src, t, el, translate, productCard, softCard, menu };
 })();

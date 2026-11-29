@@ -115,6 +115,100 @@ content:
       label: Ссылка на видео
       description: Ссылка для встраивания с VK Видео, Rutube или YouTube либо путь к файлу на сайте, например /assets/video/cube.mp4. Можно оставить пустым.
       type: string
+- name: software
+  label: Программы
+  type: file
+  path: content/software.json
+  format: json
+  fields:
+  - name: items
+    label: Список программ
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
+    fields:
+    - name: id
+      label: Адрес страницы
+      type: string
+      description: Латиницей без пробелов, например mapper. Лучше не менять.
+      required: true
+    - name: name
+      label: Название
+      type: string
+      required: true
+    - name: platform
+      label: Платформа
+      type: string
+      description: 'Например: Windows или Android.'
+    - name: version
+      label: Версия
+      type: string
+    - name: tagline
+      label: Слоган
+      type: string
+    - name: tagline_en
+      label: Слоган на английском
+      type: string
+    - name: text
+      label: Описание
+      type: text
+    - name: text_en
+      label: Описание на английском
+      type: text
+    - name: cover
+      label: Обложка для карточки
+      type: image
+    - name: shots
+      label: Скриншоты
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{caption}'
+      fields:
+      - name: image
+        label: Скриншот
+        type: image
+      - name: image_ru
+        label: Тот же скриншот с русским интерфейсом
+        description: Необязательно.
+        type: image
+      - name: caption
+        label: Подпись
+        type: string
+      - name: caption_en
+        label: Подпись на английском
+        type: string
+    - name: features
+      label: Преимущества
+      type: object
+      list: true
+      fields:
+      - name: ru
+        label: По-русски
+        type: string
+      - name: en
+        label: По-английски
+        type: string
+    - name: specs
+      label: Характеристики
+      type: object
+      list: true
+      fields:
+      - name: name
+        label: Параметр
+        type: string
+      - name: value
+        label: Значение
+        type: string
+      - name: name_en
+        label: Параметр на английском
+        type: string
+      - name: value_en
+        label: Значение на английском
+        type: string
 - name: gallery
   label: Галерея
   type: file
