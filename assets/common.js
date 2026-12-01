@@ -19,13 +19,30 @@ window.SL = (() => {
     return a;
   };
 
+  // ролик без звука играет, пока виден на экране
+  const clipWatch = 'IntersectionObserver' in window ? new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause();
+  }), { threshold: 0.25 }) : null;
+  const autoplay = (v) => { if (clipWatch) clipWatch.observe(v); else v.autoplay = true; };
+
   const softCard = (p) => {
     const a = el('a', 'card soft');
     a.href = 'product.html?soft=' + encodeURIComponent(p.id);
-    const img = el('img');
-    img.loading = 'lazy';
-    img.src = src(p.cover || ((p.shots || [])[0] || {}).image);
-    img.alt = p.name;
+    const cover = src(p.cover || ((p.shots || [])[0] || {}).image);
+    let img;
+    if (p.card_clip && p.card_clip.src) {
+      img = el('video');
+      img.muted = true; img.loop = true; img.playsInline = true; img.preload = 'none';
+      img.setAttribute('muted', ''); img.setAttribute('playsinline', '');
+      img.poster = src(p.card_clip.poster) || cover;
+      img.src = src(p.card_clip.src);
+      autoplay(img);
+    } else {
+      img = el('img');
+      img.loading = 'lazy';
+      img.src = cover;
+      img.alt = p.name;
+    }
     a.append(img, el('span', 'os', p.platform || ''), el('h3', '', p.name), el('p', '', t(p.tagline, p.tagline_en)), el('span', 'link', 'Подробнее'));
     return a;
   };
@@ -63,5 +80,5 @@ window.SL = (() => {
     document.getElementById('year').textContent = new Date().getFullYear();
   };
 
-  return { getJSON, src, t, el, translate, productCard, softCard, menu };
+  return { getJSON, src, t, el, translate, productCard, softCard, autoplay, menu };
 })();

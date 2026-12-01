@@ -134,6 +134,9 @@ content:
       type: string
       description: Латиницей без пробелов, например mapper. Лучше не менять.
       required: true
+    - name: hidden
+      label: Скрыть программу с сайта
+      type: boolean
     - name: name
       label: Название
       type: string
@@ -161,19 +164,15 @@ content:
       label: Обложка для карточки
       type: image
     - name: shots
-      label: Скриншоты
+      label: Скриншоты (английский интерфейс или общие)
       type: object
-      list:
+      list: &id001
         collapsible:
           collapsed: true
           summary: '{caption}'
-      fields:
+      fields: &id002
       - name: image
         label: Скриншот
-        type: image
-      - name: image_ru
-        label: Тот же скриншот с русским интерфейсом
-        description: Необязательно.
         type: image
       - name: caption
         label: Подпись
@@ -181,6 +180,12 @@ content:
       - name: caption_en
         label: Подпись на английском
         type: string
+    - name: shots_ru
+      label: Скриншоты с русским интерфейсом
+      type: object
+      list: *id001
+      fields: *id002
+      description: Показываются на русской версии сайта. Если пусто, берутся общие.
     - name: features
       label: Преимущества
       type: object

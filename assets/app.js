@@ -95,7 +95,7 @@
 
   // программы
   getJSON('content/software.json').then((data) => {
-    const cards = (data.items || []).map(SL.softCard);
+    const cards = (data.items || []).filter((x) => !x.hidden).map(SL.softCard);
     document.getElementById('softCards').replaceChildren(...cards);
     reveal(cards);
     translate();

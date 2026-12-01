@@ -57,47 +57,221 @@
       ],
       "shots": [
         {
-          "image": "/assets/img/soft/mapper-01-main.webp",
-          "caption": "Редактор эффектов с 3D-сценой, музыкой и дорожкой для каждого костюма",
-          "caption_en": "Effects editor with the 3D stage, music and a track for every costume"
+          "image": "/assets/img/soft/mapper-en-01.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-03-stage-3d.webp",
-          "caption": "Просмотр шоу в 3D на весь экран",
-          "caption_en": "Full screen 3D preview of the show"
+          "image": "/assets/img/soft/mapper-en-02.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-02-timeline.webp",
-          "caption": "Наложенные эффекты на таймлайне и 2D-просмотр диодов",
-          "caption_en": "Overlapping effects on the timeline with the 2D LED preview"
+          "image": "/assets/img/soft/mapper-en-03.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-04-formation.webp",
-          "caption": "Построение клином, посохи в руках у танцоров",
-          "caption_en": "Wedge formation with staffs in the dancers' hands"
+          "image": "/assets/img/soft/mapper-en-04.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-05-stage-top.webp",
-          "caption": "Построение по кругу с высокой камеры",
-          "caption_en": "Circle formation from a high camera angle"
+          "image": "/assets/img/soft/mapper-en-05.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-06-video.webp",
-          "caption": "Один видеоролик сразу на всех костюмах",
-          "caption_en": "One video clip mapped onto all costumes at once"
+          "image": "/assets/img/soft/mapper-en-06.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-07-export.webp",
-          "caption": "Выгрузка CSV для контроллеров и видео с музыкой",
-          "caption_en": "Export to CSV for controllers and to video with music"
+          "image": "/assets/img/soft/mapper-en-07.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
-          "image": "/assets/img/soft/mapper-08-scheme.webp",
-          "caption": "Редактор схемы с костюмами, портами и числом диодов",
-          "caption_en": "Scheme editor with costumes, ports and LED counts"
+          "image": "/assets/img/soft/mapper-en-08.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-09.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-10.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-11.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-12.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-13.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-14.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-15.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-16.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
         }
       ],
-      "cover": "/assets/img/soft/mapper-cover.webp"
+      "cover": "/assets/img/soft/mapper-cover.webp",
+      "shots_ru": [
+        {
+          "image": "/assets/img/soft/mapper-ru-01.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-02.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-03.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-04.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-05.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-06.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-07.webp",
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-08.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-09.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-10.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-11.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-12.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-13.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-14.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-15.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-16.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-17.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-18.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-19.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-20.webp",
+          "caption": "Схема",
+          "caption_en": "Scheme"
+        }
+      ],
+      "clips": [
+        {
+          "src": "/assets/video/soft/mapper-en-1.mp4",
+          "poster": "/assets/img/soft/mapper-en-1-poster.webp"
+        },
+        {
+          "src": "/assets/video/soft/mapper-en-2.mp4",
+          "poster": "/assets/img/soft/mapper-en-2-poster.webp"
+        }
+      ],
+      "clips_ru": [
+        {
+          "src": "/assets/video/soft/mapper-ru-1.mp4",
+          "poster": "/assets/img/soft/mapper-ru-1-poster.webp"
+        },
+        {
+          "src": "/assets/video/soft/mapper-ru-2.mp4",
+          "poster": "/assets/img/soft/mapper-ru-2-poster.webp"
+        },
+        {
+          "src": "/assets/video/soft/mapper-ru-3.mp4",
+          "poster": "/assets/img/soft/mapper-ru-3-poster.webp"
+        },
+        {
+          "src": "/assets/video/soft/mapper-ru-4.mp4",
+          "poster": "/assets/img/soft/mapper-ru-4-poster.webp"
+        }
+      ],
+      "card_clip": {
+        "src": "/assets/video/soft/mapper-card.mp4",
+        "poster": "/assets/img/soft/mapper-card-poster.webp"
+      }
     },
     {
       "id": "choreographic",
@@ -154,44 +328,8 @@
           "value_en": "Russian"
         }
       ],
-      "shots": [
-        {
-          "image": "/assets/img/soft/choreographic-01-main.webp",
-          "caption": "Программа для Windows, 3D-сцена и свет всех костюмов на ленте времени",
-          "caption_en": "Windows app, the 3D stage and every costume's light on the timeline"
-        },
-        {
-          "image": "/assets/img/soft/choreographic-02-formation.webp",
-          "caption": "Расстановка Клин, пунктир показывает, откуда пришёл каждый танцор",
-          "caption_en": "The Wedge formation, dashed lines show where each dancer came from"
-        },
-        {
-          "image": "/assets/img/soft/choreographic-03-paths.webp",
-          "caption": "Пути переходов в круг, крайние танцоры идут дугой",
-          "caption_en": "Transition paths into the circle, the outer dancers walk an arc"
-        },
-        {
-          "image": "/assets/img/soft/choreographic-04-light.webp",
-          "caption": "Режим света, каждая группа горит своим цветом",
-          "caption_en": "Light mode, each group glows in its own colour"
-        },
-        {
-          "image": "/assets/img/soft/choreographic-05-3d.webp",
-          "caption": "Финал в 3D, платформа поднимается, костюмы светятся",
-          "caption_en": "The finale in 3D, the platform rises and the costumes glow"
-        },
-        {
-          "image": "/assets/img/soft/choreographic-06-music.webp",
-          "caption": "Монтаж музыки, трек разрезан на три куска",
-          "caption_en": "Music editing, the track is cut into three pieces"
-        },
-        {
-          "image": "/assets/img/soft/choreographic-07-mapper.webp",
-          "caption": "Файл для Soul Light Mapper, хореография вместе с музыкой",
-          "caption_en": "The file for Soul Light Mapper, the choreography together with its music"
-        }
-      ],
-      "cover": "/assets/img/soft/choreographic-cover.webp"
+      "shots": [],
+      "hidden": true
     },
     {
       "id": "soulspin",
@@ -262,37 +400,57 @@
       ],
       "shots": [
         {
-          "image": "/assets/img/soft/soulspin-pc-01-main.webp",
-          "caption": "Главное окно: шоу из десяти эффектов и превью вращающихся пои",
-          "caption_en": "The main window: a show of ten effects and the spinning-poi preview"
+          "image": "/assets/img/soft/soulspin-en-01.webp"
         },
         {
-          "image": "/assets/img/soft/soulspin-pc-02-pov.webp",
-          "caption": "POV-превью: как эффект выглядит на пои в движении",
-          "caption_en": "POV preview: how the effect looks on poi in motion"
+          "image": "/assets/img/soft/soulspin-en-02.webp"
         },
         {
-          "image": "/assets/img/soft/soulspin-pc-03-catalog.webp",
-          "caption": "Каталог эффектов: добавить в шоу или сразу отправить на пои",
-          "caption_en": "Effect catalog: add effects to the show or send them straight to the poi"
+          "image": "/assets/img/soft/soulspin-en-03.webp"
         },
         {
-          "image": "/assets/img/soft/soulspin-pc-05-timeline.webp",
-          "caption": "Монтаж: сцены на шкале времени под музыкой с долями",
-          "caption_en": "Show editor: scenes on a time line under the music with beats"
+          "image": "/assets/img/soft/soulspin-en-04.webp"
         },
         {
-          "image": "/assets/img/soft/soulspin-pc-04-draw.webp",
-          "caption": "Рисовать пои: раскрасить линейку по диодам и задать появление",
-          "caption_en": "Draw poi: colour the stick LED by LED and set how it appears"
+          "image": "/assets/img/soft/soulspin-en-05.webp"
         },
         {
-          "image": "/assets/img/soft/soulspin-pc-07-text.webp",
-          "caption": "Текстовые сцены: любое слово или имя своим шрифтом и цветом",
-          "caption_en": "Text scenes: any word or name in your font and colours"
+          "image": "/assets/img/soft/soulspin-en-06.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-en-07.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-en-08.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-en-09.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-en-10.webp"
         }
       ],
-      "cover": "/assets/img/soft/soulspin-pc-cover.webp"
+      "cover": "/assets/img/soft/soulspin-cover.webp",
+      "shots_ru": [
+        {
+          "image": "/assets/img/soft/soulspin-ru-01.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-ru-02.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-ru-03.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-ru-04.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-ru-05.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-ru-06.webp"
+        }
+      ]
     },
     {
       "id": "soulspin-mobile",
@@ -349,34 +507,8 @@
           "value_en": "English and Russian"
         }
       ],
-      "shots": [
-        {
-          "image": "/assets/img/soft/soulspin-mobile-03-catalog.webp",
-          "caption": "Каталог готовых узоров, можно выбрать сразу несколько",
-          "caption_en": "Catalog of ready patterns, pick several at once"
-        },
-        {
-          "image": "/assets/img/soft/soulspin-mobile-04-editor.webp",
-          "caption": "Рисование пои, цвета и градиент прямо по диодам",
-          "caption_en": "Draw the poi, colours and gradient right on the LEDs"
-        },
-        {
-          "image": "/assets/img/soft/soulspin-mobile-05-add-scene.webp",
-          "caption": "Новая сцена из фото, каталога, рисунка или текста",
-          "caption_en": "Add a scene from a photo, the catalog, a drawing or text"
-        },
-        {
-          "image": "/assets/img/soft/soulspin-mobile-06-send.webp",
-          "caption": "Отправка на пои: контроллер, лента и связь в одном окне",
-          "caption_en": "Sending to poi: controller, strip and link in one sheet"
-        },
-        {
-          "image": "/assets/img/soft/soulspin-mobile-08-catalog-ru.webp",
-          "caption": "Каталог на русском",
-          "caption_en": "Catalog in Russian"
-        }
-      ],
-      "cover": "/assets/img/soft/soulspin-mobile-cover.webp"
+      "shots": [],
+      "hidden": true
     },
     {
       "id": "rlk-server",
@@ -441,37 +573,51 @@
       ],
       "shots": [
         {
-          "image": "/assets/img/soft/rlk-pc-02-monitoring.webp",
-          "caption": "Частота кадров каждого костюма и SD-карта костюма во время шоу",
-          "caption_en": "Frame rate of every costume and the costume SD card during the show",
-          "image_ru": "/assets/img/soft/rlk-pc-02-monitoring-ru.webp"
+          "image": "/assets/img/soft/rlk-pc-en-01.webp"
         },
         {
-          "image": "/assets/img/soft/rlk-pc-01-main.webp",
-          "caption": "Идёт шоу: таймер, звуковая дорожка, пять костюмов на связи с зарядом и сигналом",
-          "caption_en": "Show running: timer, waveform, five costumes online with battery and signal",
-          "image_ru": "/assets/img/soft/rlk-pc-01-main-ru.webp"
+          "image": "/assets/img/soft/rlk-pc-en-02.webp"
         },
         {
-          "image": "/assets/img/soft/rlk-pc-03-costume.webp",
-          "caption": "Окно костюма: эффекты, файлы на SD-карте и прошивка по Wi-Fi",
-          "caption_en": "Costume window: effects, SD card files and firmware over Wi-Fi",
-          "image_ru": "/assets/img/soft/rlk-pc-03-costume-ru.webp"
+          "image": "/assets/img/soft/rlk-pc-en-03.webp"
         },
         {
-          "image": "/assets/img/soft/rlk-pc-04-wifi-flashing.webp",
-          "caption": "Прошивка по Wi-Fi, каждому костюму своя прошивка",
-          "caption_en": "Wi-Fi flashing in progress, each costume gets its own firmware",
-          "image_ru": "/assets/img/soft/rlk-pc-04-wifi-flashing-ru.webp"
+          "image": "/assets/img/soft/rlk-pc-en-04.webp"
         },
         {
-          "image": "/assets/img/soft/rlk-pc-05-firmware-update.webp",
-          "caption": "Новейшая прошивка из папки выбрана для костюма со старой версией",
-          "caption_en": "Newest firmware from the folder picked for an outdated costume",
-          "image_ru": "/assets/img/soft/rlk-pc-05-firmware-update-ru.webp"
+          "image": "/assets/img/soft/rlk-pc-en-05.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-en-06.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-en-07.webp"
         }
       ],
-      "cover": "/assets/img/soft/rlk-pc-cover.webp"
+      "cover": "/assets/img/soft/rlk-pc-cover.webp",
+      "shots_ru": [
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-01.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-02.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-03.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-04.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-05.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-06.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-07.webp"
+        }
+      ]
     },
     {
       "id": "rlk-mobile",
@@ -562,69 +708,6 @@
         }
       ],
       "cover": "/assets/img/soft/rlk-mobile-cover.webp"
-    },
-    {
-      "id": "license",
-      "name": "SL License-Generator",
-      "platform": "Windows",
-      "version": "1.0.0",
-      "tagline": "Ваша лицензия. Ваш компьютер. Ваша программа.",
-      "tagline_en": "Your license. Your computer. Your program.",
-      "text": "Каждая программа Soul Light защищена собственной лицензией. Вы присылаете ID устройства из окна лицензии программы и получаете личный файл ключа. Он открывает полную версию только на вашем компьютере и только в той программе, для которой выпущен.",
-      "text_en": "Every Soul Light program is protected by its own license. Send us the device ID shown in the program's license window and you receive a personal key file. It unlocks the full version on your computer only, and only in the program it was issued for.",
-      "features": [
-        {
-          "ru": "Ключ привязан к вашему компьютеру, вашей лицензией не воспользуется никто другой",
-          "en": "The key is bound to your computer, so nobody else can use your license"
-        },
-        {
-          "ru": "Отдельный ключ для каждой программы: Mapper, SoulSpin и RLK Server",
-          "en": "A separate key for each program: Mapper, SoulSpin and RLK Server"
-        },
-        {
-          "ru": "Быстрая выдача, нужен только ID устройства из вашей программы",
-          "en": "Fast delivery. All we need is the device ID from your program"
-        },
-        {
-          "ru": "Активация одним небольшим файлом",
-          "en": "Activation with a single small file"
-        },
-        {
-          "ru": "Без ключа программы работают в ознакомительном режиме, их можно попробовать до покупки",
-          "en": "Without a key the programs run in trial mode, so you can try them before you buy"
-        }
-      ],
-      "specs": [
-        {
-          "name": "Версия",
-          "value": "1.0.0",
-          "name_en": "Version",
-          "value_en": "1.0.0"
-        }
-      ],
-      "shots": [
-        {
-          "image": "/assets/img/soft/license-01-main.webp",
-          "caption": "Выбираем программу, вводим ID устройства и выпускаем ключ одним нажатием",
-          "caption_en": "Choose the program, enter the device ID and issue the key in one click"
-        },
-        {
-          "image": "/assets/img/soft/license-02-programs.webp",
-          "caption": "Один инструмент для всех программ Soul Light",
-          "caption_en": "One tool for every Soul Light program"
-        },
-        {
-          "image": "/assets/img/soft/license-03-issue.webp",
-          "caption": "Ключ готов и сохранён в отдельной папке для этого компьютера",
-          "caption_en": "The key is ready and saved in a personal folder for that computer"
-        },
-        {
-          "image": "/assets/img/soft/license-04-journal-menu.webp",
-          "caption": "Каждый выданный ключ записывается в журнал",
-          "caption_en": "Every issued key is recorded in a journal"
-        }
-      ],
-      "cover": "/assets/img/soft/license-cover.webp"
     }
   ]
 }
