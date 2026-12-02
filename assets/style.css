@@ -408,3 +408,8 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
   .lightbox .lb-nav { width: 44px; height: 72px; font-size: 34px; }
   .lb-info { padding: 0 16px; font-size: 14px; }
 }
+/* dark scrollbar under thumbnails */
+.pd-thumbs { scrollbar-width: thin; scrollbar-color: #3a3a52 transparent; padding-bottom: 6px; }
+.pd-thumbs::-webkit-scrollbar { height: 6px; }
+.pd-thumbs::-webkit-scrollbar-thumb { background: #3a3a52; border-radius: 6px; }
+.pd-thumbs::-webkit-scrollbar-track { background: transparent; }

@@ -78,28 +78,28 @@
         },
         {
           "image": "/assets/img/soft/mapper-en-05.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
         },
         {
           "image": "/assets/img/soft/mapper-en-06.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Редактор эффектов",
+          "caption_en": "Effects Editor"
         },
         {
           "image": "/assets/img/soft/mapper-en-07.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-en-08.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-en-09.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-en-10.webp",
@@ -123,18 +123,28 @@
         },
         {
           "image": "/assets/img/soft/mapper-en-14.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
           "image": "/assets/img/soft/mapper-en-15.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
           "image": "/assets/img/soft/mapper-en-16.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-17.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-en-18.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         }
       ],
       "cover": "/assets/img/soft/mapper-cover.webp",
@@ -176,28 +186,28 @@
         },
         {
           "image": "/assets/img/soft/mapper-ru-08.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-ru-09.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-ru-10.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-ru-11.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-ru-12.webp",
-          "caption": "Видеоредактор",
-          "caption_en": "Video Editor"
+          "caption": "Схема",
+          "caption_en": "Scheme"
         },
         {
           "image": "/assets/img/soft/mapper-ru-13.webp",
@@ -216,28 +226,33 @@
         },
         {
           "image": "/assets/img/soft/mapper-ru-16.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
           "image": "/assets/img/soft/mapper-ru-17.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
           "image": "/assets/img/soft/mapper-ru-18.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
           "image": "/assets/img/soft/mapper-ru-19.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         },
         {
           "image": "/assets/img/soft/mapper-ru-20.webp",
-          "caption": "Схема",
-          "caption_en": "Scheme"
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
+        },
+        {
+          "image": "/assets/img/soft/mapper-ru-21.webp",
+          "caption": "Видеоредактор",
+          "caption_en": "Video Editor"
         }
       ],
       "clips": [
@@ -437,6 +452,12 @@
         },
         {
           "image": "/assets/img/soft/soulspin-en-13.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-en-14.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-en-15.webp"
         }
       ],
       "cover": "/assets/img/soft/soulspin-cover.webp",
@@ -482,6 +503,9 @@
         },
         {
           "image": "/assets/img/soft/soulspin-ru-14.webp"
+        },
+        {
+          "image": "/assets/img/soft/soulspin-ru-15.webp"
         }
       ]
     },
@@ -625,6 +649,15 @@
         },
         {
           "image": "/assets/img/soft/rlk-pc-en-07.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-en-08.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-en-09.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-en-10.webp"
         }
       ],
       "cover": "/assets/img/soft/rlk-pc-cover.webp",
@@ -649,6 +682,15 @@
         },
         {
           "image": "/assets/img/soft/rlk-pc-ru-07.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-08.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-09.webp"
+        },
+        {
+          "image": "/assets/img/soft/rlk-pc-ru-10.webp"
         }
       ]
     },
