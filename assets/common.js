@@ -71,6 +71,50 @@ window.SL = (() => {
     if (stub && links.length) stub.remove();
   }).catch(console.error);
 
+  // просмотр фото на весь экран: стрелки, клавиши, свайп
+  let viewList = [], viewIdx = 0;
+  const view = (list, i) => {
+    const lb = document.getElementById('lightbox');
+    if (!lb || !list.length) return;
+    const img = lb.querySelector('img');
+    if (!lb.dataset.ready) {
+      lb.dataset.ready = '1';
+      lb.append(el('p', 'lb-info'));
+      const step = (d) => view(viewList, viewIdx + d);
+      const close = () => { lb.hidden = true; img.removeAttribute('src'); document.documentElement.style.overflow = ''; };
+      lb.addEventListener('click', (e) => {
+        if (e.target.classList.contains('lb-prev')) step(-1);
+        else if (e.target.classList.contains('lb-next')) step(1);
+        else if (e.target !== img) close();
+      });
+      addEventListener('keydown', (e) => {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+      });
+      let x0 = null, y0 = 0;
+      lb.addEventListener('touchstart', (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
+      lb.addEventListener('touchend', (e) => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        x0 = null;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
+      }, { passive: true });
+    }
+    viewList = list;
+    viewIdx = (i + list.length) % list.length;
+    const it = list[viewIdx];
+    img.src = it.src;
+    img.alt = it.alt || '';
+    lb.querySelector('.lb-info').textContent = (list.length > 1 ? (viewIdx + 1) + ' / ' + list.length : '') + (it.caption ? (list.length > 1 ? '  ·  ' : '') + it.caption : '');
+    lb.querySelectorAll('.lb-nav').forEach((b) => { b.hidden = list.length < 2; });
+    lb.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    // соседние фото подгружаются заранее, чтобы листалось без задержки
+    [1, -1].forEach((d) => { const n = list[(viewIdx + d + list.length) % list.length]; if (n) new Image().src = n.src; });
+  };
+
   const menu = () => {
     socials();
     const burger = document.getElementById('burger'), nav = document.getElementById('nav');
@@ -80,5 +124,5 @@ window.SL = (() => {
     document.getElementById('year').textContent = new Date().getFullYear();
   };
 
-  return { getJSON, src, t, el, translate, productCard, softCard, autoplay, menu };
+  return { getJSON, src, t, el, translate, productCard, softCard, autoplay, view, menu };
 })();

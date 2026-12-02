@@ -395,3 +395,16 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
 .clips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .clips video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #000; border-radius: 18px; border: 1px solid var(--line); }
 @media (max-width: 760px) { .clips { grid-template-columns: 1fr; } }
+
+/* ===== photo viewer ===== */
+.lightbox { touch-action: pan-y pinch-zoom; }
+.lightbox img { max-height: calc(100svh - 110px); user-select: none; -webkit-user-drag: none; }
+.lightbox .lb-nav { width: 64px; height: 96px; border-radius: 14px; background: #0009; }
+.lightbox .lb-nav:hover { background: #000d; color: var(--cyan); }
+.lightbox .lb-nav[hidden] { display: none; }
+.lb-info { position: absolute; left: 0; right: 0; bottom: 16px; margin: 0; padding: 0 70px; text-align: center; color: #c9c9d6; font-size: 15px; pointer-events: none; }
+@media (max-width: 760px) {
+  .lightbox { padding: 8px; }
+  .lightbox .lb-nav { width: 44px; height: 72px; font-size: 34px; }
+  .lb-info { padding: 0 16px; font-size: 14px; }
+}

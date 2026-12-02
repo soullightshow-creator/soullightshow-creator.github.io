@@ -102,27 +102,8 @@
   }).catch(console.error);
 
   // галерея с просмотром
-  const lb = document.getElementById('lightbox');
-  const lbImg = lb.querySelector('img');
-  let items = [], idx = 0;
-  const show = (i) => {
-    idx = (i + items.length) % items.length;
-    lbImg.src = items[idx].href;
-    lbImg.alt = items[idx].querySelector('img').alt;
-    lb.hidden = false;
-  };
-  const close = () => { lb.hidden = true; lbImg.removeAttribute('src'); };
-  lb.addEventListener('click', (e) => {
-    if (e.target.classList.contains('lb-prev')) show(idx - 1);
-    else if (e.target.classList.contains('lb-next')) show(idx + 1);
-    else if (e.target !== lbImg) close();
-  });
-  addEventListener('keydown', (e) => {
-    if (lb.hidden) return;
-    if (e.key === 'Escape') close();
-    if (e.key === 'ArrowLeft') show(idx - 1);
-    if (e.key === 'ArrowRight') show(idx + 1);
-  });
+  let items = [];
+  const show = (i) => SL.view(items.map((x) => ({ src: x.href, alt: x.querySelector('img').alt, caption: x.querySelector('img').alt })), i);
   getJSON('content/gallery.json').then((data) => {
     const list = data.items || data;
     items = list.filter((g) => g.image).map((g, i) => {

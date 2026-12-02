@@ -38,8 +38,9 @@
 
     // галерея
     const main = $('pdMain'), thumbs = $('pdThumbs');
-    let shots = [];
+    let shots = [], cur = 0;
     const pick = (i) => {
+      cur = i;
       const s = shots[i];
       main.src = src(s.image);
       main.onload = () => main.parentElement.classList.toggle('tall', main.naturalHeight > main.naturalWidth);
@@ -82,9 +83,12 @@
     };
     clips();
 
+    // фото открывается на весь экран и листается стрелками, клавишами или пальцем
+    main.style.cursor = 'zoom-in';
+    main.addEventListener('click', () => SL.view(shots.map((s) => ({
+      src: src(s.image), alt: name, caption: (ruUi() ? s.caption : s.caption_en || s.caption) || '',
+    })), cur));
     if (soft) {
-      main.style.cursor = 'zoom-in';
-      main.addEventListener('click', () => window.open(main.src, '_blank', 'noopener'));
       let shown = ruUi();
       new MutationObserver(() => { if (ruUi() !== shown) { shown = ruUi(); gallery(); clips(); translate(); } })
         .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
