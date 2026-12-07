@@ -402,3 +402,34 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
 .pd-thumbs::-webkit-scrollbar { height: 6px; }
 .pd-thumbs::-webkit-scrollbar-thumb { background: #3a3a52; border-radius: 6px; }
 .pd-thumbs::-webkit-scrollbar-track { background: transparent; }
+
+/* ===== движение по правилам Эмиля Ковальски (пример) ===== */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+/* 1. отклик на нажатие */
+.btn, .socials a, .lb-nav, .hero-dots button, .pd-thumbs button { -webkit-tap-highlight-color: transparent; }
+.btn { transition: box-shadow .25s, background .25s, color .25s, border-color .25s, transform 160ms var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.socials a:active { transform: scale(0.94); }
+/* 2. наведение только там, где есть мышь, на телефоне карточки не залипают приподнятыми */
+@media not ((hover: hover) and (pointer: fine)) {
+  .card:hover, .tech-card:hover, .socials a:hover { transform: none; }
+  .show:hover img, .g:hover img { transform: none; filter: none; }
+}
+/* 3. появление блоков быстрее и короче */
+.rv { transform: translateY(16px); transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); transition-delay: calc(var(--i, 0) * 60ms); }
+/* 4. меню на телефоне выезжает, а не выскакивает */
+@media (max-width: 760px) {
+  .nav { transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), display 200ms allow-discrete; }
+  .nav.open { opacity: 1; transform: none; }
+  @starting-style { .nav.open { opacity: 0; transform: translateY(-8px); } }
+}
+/* 5. просмотр фото открывается плавно */
+.lightbox:not([hidden]) { animation: lb-in 200ms var(--ease-out); }
+.lightbox:not([hidden]) img { animation: lb-img 260ms var(--ease-out); }
+@keyframes lb-in { from { opacity: 0; } }
+@keyframes lb-img { from { opacity: 0; transform: scale(0.96); } }
+@media (prefers-reduced-motion: reduce) {
+  .btn:active, .socials a:active { transform: none; }
+  .nav { transition: opacity 150ms; } @starting-style { .nav.open { transform: none; } }
+  .lightbox:not([hidden]) img { animation: lb-in 150ms; }
+}

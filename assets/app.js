@@ -12,7 +12,7 @@
   const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
     for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }, { rootMargin: '0px 0px -8% 0px' }) : null;
-  const reveal = (els) => { if (io) els.forEach((n) => { n.classList.add('rv'); io.observe(n); }); };
+  const reveal = (els) => { if (io) els.forEach((n, k) => { n.classList.add('rv'); if (els.length > 1 && els.length < 13 && Array.isArray(els)) n.style.setProperty('--i', k % 4); io.observe(n); }); };
   reveal(document.querySelectorAll('.head, .show, .tech-card, .boards, .order li, .terms div, .lab-img, .lab-text, .contact > *'));
 
   // слайдер первого экрана
