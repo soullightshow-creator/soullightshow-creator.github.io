@@ -15,7 +15,7 @@
     // первый экран
     'Световое пиксельное шоу': 'LED pixel show',
     'Свет, который': 'Light that', 'танцует': 'dances',
-    'Шоу в светодиодных костюмах и реквизит собственной разработки. Каждый пиксель управляется и попадает в музыку.': 'Shows in LED suits and props we design ourselves. Every pixel is controlled and lands on the beat.',
+    'Световое пиксельное шоу в светодиодных костюмах и реквизит собственной разработки. Каждый пиксель управляется и попадает в музыку.': 'An LED pixel show in light-up suits, with props we design ourselves. Every pixel is controlled and lands on the beat.',
     'Заказать шоу': 'Book a show', 'Смотреть реквизит': 'See the props',
     'Четыре артиста в пиксельных костюмах со светодиодными веерами': 'Four performers in pixel suits with LED fans',
 
