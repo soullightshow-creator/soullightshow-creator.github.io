@@ -122,6 +122,14 @@ window.SL = (() => {
     burger.addEventListener('click', () => set(!nav.classList.contains('open')));
     nav.addEventListener('click', (e) => { if (e.target.tagName === 'A') set(false); });
     document.getElementById('year').textContent = new Date().getFullYear();
+    // пункт меню того раздела, который сейчас на экране, подсвечен
+    const links = [...nav.querySelectorAll('a[href^="#"]')];
+    if (links.length && 'IntersectionObserver' in window) {
+      const spy = new IntersectionObserver((es) => {
+        es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      document.querySelectorAll('section[id]').forEach((s) => spy.observe(s));
+    }
   };
 
   return { getJSON, src, t, el, translate, productCard, softCard, autoplay, view, menu };

@@ -39,6 +39,26 @@
     // галерея
     const main = $('pdMain'), thumbs = $('pdThumbs');
     let shots = [], cur = 0;
+    // стрелки у ленты миниатюр, появляются только с той стороны, где за краем есть ещё фото
+    const strip = el('div', 'pd-strip');
+    thumbs.before(strip); strip.append(thumbs);
+    const arrows = [-1, 1].map((d) => {
+      const b = el('button', 'pd-arr ' + (d < 0 ? 'prev' : 'next'), d < 0 ? '‹' : '›');
+      b.type = 'button';
+      b.setAttribute('aria-label', d < 0 ? 'Назад' : 'Дальше');
+      b.addEventListener('click', () => thumbs.scrollBy({ left: d * thumbs.clientWidth * 0.8, behavior: 'smooth' }));
+      strip.append(b);
+      return b;
+    });
+    const edges = () => {
+      const max = thumbs.scrollWidth - thumbs.clientWidth - 2;
+      arrows[0].hidden = thumbs.hidden || thumbs.scrollLeft <= 2;
+      arrows[1].hidden = thumbs.hidden || thumbs.scrollLeft >= max;
+      strip.classList.toggle('more-l', !arrows[0].hidden);
+      strip.classList.toggle('more-r', !arrows[1].hidden);
+    };
+    thumbs.addEventListener('scroll', edges, { passive: true });
+    addEventListener('resize', edges);
     const pick = (i) => {
       cur = i;
       const s = shots[i];
@@ -48,6 +68,9 @@
       $('pdCaption').hidden = !s.caption;
       if (s.caption) { $('pdCaption').textContent = t(s.caption, s.caption_en); translate(); }
       [...thumbs.children].forEach((b, k) => b.classList.toggle('on', k === i));
+      // выбранная миниатюра встаёт в середину ленты, так соседние фото сами подъезжают
+      const b = thumbs.children[i];
+      if (b && thumbs.scrollWidth > thumbs.clientWidth) thumbs.scrollTo({ left: b.offsetLeft - (thumbs.clientWidth - b.offsetWidth) / 2, behavior: 'smooth' });
     };
     const gallery = () => {
       shots = shotList();
@@ -64,6 +87,7 @@
       thumbs.hidden = shots.length < 2;
       $('pdMain').parentElement.hidden = !shots.length;
       if (shots.length) pick(0);
+      requestAnimationFrame(edges);
     };
     gallery();
 

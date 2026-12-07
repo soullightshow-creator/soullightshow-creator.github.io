@@ -435,3 +435,47 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
 }
 /* заголовок первого экрана скрыт с экрана, но остаётся для поиска и экранных читалок */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* ===== лента миниатюр со стрелками ===== */
+.pd-strip { position: relative; margin-top: 10px; }
+.pd-strip .pd-thumbs { margin-top: 0; position: relative; }
+.pd-arr { position: absolute; top: calc(50% - 3px); transform: translateY(-50%); z-index: 2; width: 42px; height: 42px; padding: 0 0 3px; border-radius: 50%; border: 1px solid #ffffff40; background: #07070cd9; color: var(--text); font: 300 30px/1 var(--font); display: grid; place-items: center; cursor: pointer; box-shadow: 0 4px 18px #000a; transition: border-color .2s, color .2s, box-shadow .2s, transform 160ms var(--ease-out); -webkit-tap-highlight-color: transparent; }
+.pd-arr.prev { left: 8px; }
+.pd-arr.next { right: 8px; }
+.pd-arr[hidden] { display: none; }
+.pd-arr:active { transform: translateY(-50%) scale(0.92); }
+@media (hover: hover) and (pointer: fine) { .pd-arr:hover { border-color: var(--cyan); color: var(--cyan); box-shadow: 0 0 22px #2fe6e055; } }
+/* затемнение у края, где лента продолжается */
+.pd-strip::before, .pd-strip::after { content: ''; position: absolute; top: 0; bottom: 6px; width: 70px; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.pd-strip::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
+.pd-strip::after { right: 0; background: linear-gradient(270deg, var(--bg), transparent); }
+.pd-strip.more-l::before, .pd-strip.more-r::after { opacity: 1; }
+
+/* ===== пункты меню ярче ===== */
+.nav a { position: relative; color: #e6e6ef; font-weight: 500; white-space: nowrap; letter-spacing: 0.06em; transition: color .2s, text-shadow .25s; }
+.nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -7px; height: 2px; border-radius: 2px; background: var(--grad); transform: scaleX(0); transform-origin: left; transition: transform 250ms var(--ease-out); }
+.nav a.on { color: #fff; }
+.nav a.on::after { transform: scaleX(1); }
+@media (hover: hover) and (pointer: fine) {
+  .nav a:hover { color: #fff; text-shadow: 0 0 16px #2fe6e070; }
+  .nav a:hover::after { transform: scaleX(1); }
+}
+@media (max-width: 760px) {
+  .nav a::after { display: none; }
+  .nav a.on { color: var(--cyan); }
+}
+
+/* ===== на средних экранах восемь пунктов не помещаются в строку, меню сворачивается в кнопку ===== */
+@media (min-width: 761px) and (max-width: 1365px) {
+  .lang { margin-left: auto; }
+  .burger { display: grid; gap: 7px; background: none; border: 0; padding: 12px 0 12px 12px; cursor: pointer; }
+  .burger span { width: 28px; height: 2px; background: #fff; transition: transform .25s; }
+  .burger[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
+  .burger[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
+  .nav { position: fixed; inset: 76px 0 auto 0; flex-direction: column; gap: 0; margin: 0; background: #000f; border-bottom: 1px solid var(--line); padding: 8px var(--pad) 20px; font-size: 18px; display: none; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), display 200ms allow-discrete; }
+  .nav.open { display: flex; opacity: 1; transform: none; }
+  @starting-style { .nav.open { opacity: 0; transform: translateY(-8px); } }
+  .nav a { padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--text); }
+  .nav a::after { display: none; }
+  .nav a.on { color: var(--cyan); }
+}
