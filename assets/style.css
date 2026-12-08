@@ -487,3 +487,16 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
 .mfx .rv-m { transition: none !important; }
 .mfx .lightbox:not([hidden]) img { animation: none; }
 .scroll-bar { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--grad); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; box-shadow: 0 0 10px #a35bff88; }
+
+/* ===== световые эффекты: Anime.js и Motion ===== */
+.lfx h2 .lw { white-space: nowrap; }
+.lfx .contact { position: relative; overflow: hidden; isolation: isolate; }
+.lfx .contact > :not(.led-grid) { position: relative; z-index: 1; }
+.led-grid { position: absolute; inset: 0; z-index: 0; display: grid; justify-content: center; align-content: center; pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 50%, #000 20%, transparent 78%); mask-image: radial-gradient(ellipse 60% 70% at 50% 50%, #000 20%, transparent 78%); }
+.led-grid i { width: 4px; height: 4px; border-radius: 50%; place-self: center; opacity: .12; }
+.lfx .order li::after { display: none; }
+.step-fill { position: absolute; top: -2px; left: 0; right: 0; height: 2px; background: var(--grad); transform: scaleX(0); transform-origin: 0 50%; box-shadow: 0 0 10px #a35bff88; }
+.order li::before { transition: color .4s, text-shadow .4s; }
+.order li.lit::before { color: var(--cyan); text-shadow: 0 0 14px #2fe6e0aa; }
+.plx img, .plx video { scale: 1.1; translate: 0 var(--py, 0); }
