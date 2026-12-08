@@ -504,3 +504,4 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
 /* ===== светодиодная матрица по всему сайту ===== */
 .led-bg { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
 .lfx main, .lfx .foot { position: relative; z-index: 1; }
+.lfx .pd-strip { background: var(--bg); }
