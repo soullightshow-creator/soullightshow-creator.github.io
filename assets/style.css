@@ -505,3 +505,16 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
 .led-bg { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
 .lfx main, .lfx .foot { position: relative; z-index: 1; }
 .lfx .pd-strip { background: var(--bg); }
+
+/* ===== телефон: вместо наведения подсветка по центру экрана, отклик на касание, блик на кнопках ===== */
+.tfx .card, .tfx .tech-card, .tfx .boards, .tfx .g, .tfx .show picture { transition: border-color .5s, transform .5s var(--ease-out), box-shadow .5s; }
+.tfx .card.tfocus, .tfx .tech-card.tfocus, .tfx .boards.tfocus { border-color: #6a4bb8; box-shadow: 0 0 40px #a35bff66, 0 0 12px #2fe6e033; transform: translateY(-4px); }
+.tfx .show.tfocus picture, .tfx .g.tfocus { border-color: #6a4bb8; box-shadow: 0 0 40px #a35bff66, 0 0 12px #2fe6e033; }
+.tfx .show.tfocus img { transform: scale(1.04); }
+.tfx .g.tfocus img { transform: scale(1.06); filter: brightness(1.15); }
+.tfx .card:active, .tfx .tech-card:active, .tfx .g:active { transform: scale(.97); transition-duration: .12s; }
+.tfx .card, .tfx .g { -webkit-tap-highlight-color: transparent; }
+.tfx .btn { position: relative; overflow: hidden; isolation: isolate; }
+.tfx .btn::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(105deg, transparent 35%, #ffffffb0 50%, transparent 65%); transform: translateX(-120%); animation: btn-shine 5.5s var(--ease-out) infinite; }
+.tfx .btn-ghost::after { opacity: .35; animation-delay: .3s; }
+@keyframes btn-shine { 0%, 62% { transform: translateX(-120%); } 82%, 100% { transform: translateX(120%); } }

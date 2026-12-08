@@ -72,6 +72,31 @@
     }, { passive: true });
     addEventListener('pointerdown', (e) => ring(e.clientX, e.clientY, 1), { passive: true });
     document.documentElement.addEventListener('pointerleave', () => { mx = my = -1e4; });
+
+    // на телефоне мыши нет, поэтому матрица отвечает на палец и на прокрутку:
+    // под пальцем светится пятно и бегут кольца, узор едет вместе со страницей, при быстром листании точки вспыхивают
+    let sy = scrollY, flow = 0, boost = 0, travel = 0;
+    if (touch) {
+      const finger = (e) => {
+        const p = e.touches[0]; if (!p) return;
+        mx = p.clientX; my = p.clientY; halo = 1;
+      };
+      addEventListener('touchstart', finger, { passive: true });
+      addEventListener('touchmove', finger, { passive: true });
+      addEventListener('scroll', () => {
+        const dy = scrollY - sy; sy = scrollY;
+        flow += dy;
+        boost = Math.min(1, boost + Math.abs(dy) / 260);
+        travel += Math.abs(dy);
+        // за пальцем по листанию бегут кольца, как за курсором на ПК
+        if (travel > 140) {
+          travel = 0;
+          const x = mx > -1e3 ? mx : W * (0.25 + Math.random() * 0.5);
+          const y = my > -1e3 ? my : (dy > 0 ? H * 0.8 : H * 0.2);
+          ring(x, y, 0.5);
+        }
+      }, { passive: true });
+    }
     // сама по себе раз в несколько секунд проходит большая волна из случайного места
     let nextAuto = performance.now() + 900;
 
@@ -81,8 +106,9 @@
       if (now - last < 1000 / FPS - 2) return;
       last = now;
       if (now > nextAuto) { ring(Math.random() * W, Math.random() * H, 0.8); nextAuto = now + 3800 + Math.random() * 2500; }
-      halo *= 0.985;
-      const t = now / 1000;
+      halo *= touch ? 0.96 : 0.985;
+      boost *= 0.93;
+      const t = now / 1000, fy = flow * 0.6, kb = 0.32 * boost;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, H);
       const live = [];
@@ -97,7 +123,9 @@
         for (let y = 0; y < rows; y++) {
           const py = y * GAP + GAP / 2;
           // спокойное переливание: диагональная волна и лёгкое мерцание
-          let v = 0.08 + 0.17 * (0.5 + 0.5 * Math.sin(px * 0.009 + py * 0.006 - t * 1.1)) * (0.6 + 0.4 * Math.sin(py * 0.013 + t * 0.7 + px * 0.002));
+          // fy сдвигает узор вместе с прокруткой, kb даёт вспышку при быстром листании (на ПК оба нули)
+          const qy = py + fy;
+          let v = (0.08 + kb * 0.5) + (0.17 + kb) * (0.5 + 0.5 * Math.sin(px * 0.009 + qy * 0.006 - t * 1.1)) * (0.6 + 0.4 * Math.sin(qy * 0.013 + t * 0.7 + px * 0.002));
           for (const [rx, ry, rad, p] of live) {
             const d = Math.abs(Math.hypot(px - rx, py - ry) - rad);
             if (d < 70) v += p * (1 - d / 70);
@@ -143,5 +171,17 @@
       if (!nav.classList.contains('open')) return;
       M.animate(nav.querySelectorAll('a'), { opacity: [0, 1], x: [-14, 0] }, { delay: M.stagger(0.04), type: 'spring', visualDuration: 0.3, bounce: 0.2 });
     }).observe(nav, { attributes: true, attributeFilter: ['class'] });
+  }
+
+  // 6. на телефоне вместо наведения: карточка или фото посередине экрана подсвечивается сама, как под курсором на ПК
+  if (!fine) {
+    document.documentElement.classList.add('tfx');
+    const io = new IntersectionObserver((list) => list.forEach((e) => e.target.classList.toggle('tfocus', e.isIntersecting)),
+      { rootMargin: '-38% 0px -38% 0px' });
+    const watch = () => document.querySelectorAll('.show, .card, .tech-card, .g, .boards').forEach((n) => { if (!n.dataset.tf) { n.dataset.tf = 1; io.observe(n); } });
+    watch();
+    // карточки и галерея дорисовываются скриптом позже
+    let pend = 0;
+    new MutationObserver(() => { if (!pend) pend = requestAnimationFrame(() => { pend = 0; watch(); }); }).observe(document.querySelector('main') || document.body, { childList: true, subtree: true });
   }
 })();
