@@ -72,7 +72,7 @@ window.SL = (() => {
   }).catch(console.error);
 
   // просмотр фото на весь экран: стрелки, клавиши, свайп
-  let viewList = [], viewIdx = 0;
+  let viewList = [], viewIdx = 0, stepDir = 0;
   const view = (list, i) => {
     const lb = document.getElementById('lightbox');
     if (!lb || !list.length) return;
@@ -80,8 +80,9 @@ window.SL = (() => {
     if (!lb.dataset.ready) {
       lb.dataset.ready = '1';
       lb.append(el('p', 'lb-info'));
-      const step = (d) => view(viewList, viewIdx + d);
-      const close = () => { lb.hidden = true; img.removeAttribute('src'); document.documentElement.style.overflow = ''; };
+      const step = (d) => { stepDir = d; view(viewList, viewIdx + d); };
+      const hide = () => { lb.hidden = true; img.removeAttribute('src'); document.documentElement.style.overflow = ''; };
+      const close = () => (window.SLFX ? SLFX.close(lb, img, hide) : hide());
       lb.addEventListener('click', (e) => {
         if (e.target.classList.contains('lb-prev')) step(-1);
         else if (e.target.classList.contains('lb-next')) step(1);
@@ -109,8 +110,11 @@ window.SL = (() => {
     img.alt = it.alt || '';
     lb.querySelector('.lb-info').textContent = (list.length > 1 ? (viewIdx + 1) + ' / ' + list.length : '') + (it.caption ? (list.length > 1 ? '  ·  ' : '') + it.caption : '');
     lb.querySelectorAll('.lb-nav').forEach((b) => { b.hidden = list.length < 2; });
+    const opening = lb.hidden;
     lb.hidden = false;
     document.documentElement.style.overflow = 'hidden';
+    if (window.SLFX) { if (opening) SLFX.open(img); else if (stepDir) SLFX.step(img, stepDir); }
+    stepDir = 0;
     // соседние фото подгружаются заранее, чтобы листалось без задержки
     [1, -1].forEach((d) => { const n = list[(viewIdx + d + list.length) % list.length]; if (n) new Image().src = n.src; });
   };

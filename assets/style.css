@@ -479,3 +479,11 @@ video.hero-bg { object-position: 50% 50%; background: #000; }
   .nav a::after { display: none; }
   .nav a.on { color: var(--cyan); }
 }
+
+/* ===== движение на Motion (motion.dev) ===== */
+.mfx .btn { transition: box-shadow .25s, background .25s, color .25s, border-color .25s; }
+.mfx .btn:active { transform: none; }
+.mfx .rv { transform: none; transition: none; }
+.mfx .rv-m { transition: none !important; }
+.mfx .lightbox:not([hidden]) img { animation: none; }
+.scroll-bar { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--grad); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; box-shadow: 0 0 10px #a35bff88; }
