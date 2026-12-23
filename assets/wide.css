@@ -1,0 +1,76 @@
+/* ===== широкий экран: крупная подача, только от 1001 px ===== */
+@media (min-width: 1001px) {
+  .section { padding-block: clamp(72px, 8vw, 120px); }
+  .head { margin-bottom: clamp(32px, 3.4vw, 48px); }
+
+  /* 1. номера шоу на весь экран, следующий наезжает на предыдущий */
+  #show { padding-bottom: 0; }
+  .shows { margin-inline: calc(var(--pad) * -1); gap: 0; }
+  .show, .show:nth-child(even) { position: sticky; top: 0; height: 100vh; min-height: 620px; display: flex; align-items: flex-end; padding: 0 var(--pad) clamp(56px, 9vh, 100px); background: #000; overflow: hidden; }
+  .show picture, .show:nth-child(even) picture { position: absolute; inset: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .show picture img { height: 100%; aspect-ratio: auto; object-position: 50% 40%; }
+  .show::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #000 0, #000b 24%, #0000 56%); }
+  .show-body { position: relative; z-index: 1; max-width: 640px; }
+  .show h3 { font-size: clamp(44px, 5vw, 80px); line-height: 1; text-transform: uppercase; }
+  .show p { color: #d6d6e0; font-size: 19px; max-width: 46ch; }
+
+  /* 2. ролик шоу: своя кнопка, название на кадре */
+  .reel { position: relative; margin: 0 calc(var(--pad) * -1); }
+  .reel h3 { position: absolute; z-index: 2; left: var(--pad); bottom: clamp(48px, 8vh, 90px); margin: 0; font-size: clamp(34px, 3.6vw, 56px); max-width: 14ch; pointer-events: none; transition: opacity .3s; }
+  .reel .video { border: 0; border-radius: 0; height: 100vh; min-height: 620px; aspect-ratio: auto; }
+  .reel-play { position: absolute; z-index: 2; left: 50%; top: 50%; translate: -50% -50%; width: 112px; height: 112px; border-radius: 50%; border: 0; background: var(--text); color: #000; cursor: pointer; display: grid; place-items: center; transition: transform .25s var(--ease-out), box-shadow .25s; }
+  .reel-play svg { width: 38px; margin-left: 7px; }
+  .reel-play:hover { transform: scale(1.07); box-shadow: 0 0 70px #2fe6e088; }
+  .reel.playing h3, .reel.playing .reel-play { opacity: 0; visibility: hidden; }
+
+  /* 3. реквизит: крупные плитки разного размера */
+  #cards { grid-template-columns: repeat(12, 1fr); grid-auto-rows: clamp(400px, 34vw, 560px); }
+  #cards .card { position: relative; padding: 0 0 28px; justify-content: flex-end; background: #000; }
+  #cards .card:nth-child(1) { grid-column: span 7; } #cards .card:nth-child(2) { grid-column: span 5; }
+  #cards .card:nth-child(3) { grid-column: span 5; } #cards .card:nth-child(4) { grid-column: span 7; }
+  #cards .card img { position: absolute; inset: 0; height: 72%; aspect-ratio: auto; transition: transform .8s var(--ease-out); }
+  #cards .card:hover img { transform: scale(1.03); }
+  #cards .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #000 28%, #0000 46%); }
+  #cards .card > :not(img) { position: relative; z-index: 1; margin-inline: 30px; }
+  #cards .card h3 { font-size: clamp(26px, 2.4vw, 36px); }
+  #cards .card p { flex: none; color: #c4c4d0; max-width: 46ch; }
+
+  /* 4. программы: слева список, справа большой экран программы */
+  #softCards { position: relative; grid-template-columns: minmax(300px, 30%) 1fr; column-gap: clamp(32px, 4vw, 64px); row-gap: 0; min-height: min(47vw, 760px); align-content: start; }
+  #softCards .card { grid-column: 1; position: static; display: block; background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: 22px 0; overflow: visible; transform: none !important; opacity: 1 !important; }
+  #softCards .card > :not(img):not(video) { margin-inline: 0; }
+  #softCards .card .os { margin-top: 0; color: var(--mute); }
+  #softCards .card h3 { color: var(--mute); transition: color .25s; font-size: clamp(24px, 2vw, 32px); }
+  #softCards .card.on h3 { color: var(--text); }
+  #softCards .card p, #softCards .card .link { display: none; }
+  #softCards .card.on p, #softCards .card.on .link { display: block; }
+  #softCards .card img, #softCards .card video { position: absolute; right: 0; top: 0; width: calc(70% - clamp(32px, 4vw, 64px)); height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; border: 1px solid #2a2a38; border-radius: 14px; opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }
+  #softCards .card.on img, #softCards .card.on video { opacity: 1; visibility: visible; transition: opacity .4s; }
+
+  /* 5. галерея: две живые ленты вместо длинной сетки */
+  #gallery { padding-inline: 0; overflow: hidden; }
+  #gallery .head { padding-inline: var(--pad); }
+  .grid.ribs { display: grid; grid-template-columns: 100%; grid-auto-rows: auto; gap: 14px; }
+  .rib { display: flex; gap: 14px; width: max-content; animation: rib 70s linear infinite alternate; }
+  .rib:nth-child(2) { animation-direction: alternate-reverse; }
+  .ribs:hover .rib, .ribs:focus-within .rib { animation-play-state: paused; }
+  .rib .g { flex: none; height: clamp(240px, 21vw, 340px); aspect-ratio: 16 / 10; border: 0; }
+  .rib .g.tall { aspect-ratio: 4 / 5; } .rib .g.wide { aspect-ratio: 16 / 9; }
+  @keyframes rib { from { transform: translateX(0); } to { transform: translateX(calc(100vw - 100%)); } }
+
+  /* 6. контакты: финальный кадр на весь экран */
+  .contact { min-height: 100vh; text-align: left; justify-items: start; align-content: center; border: 0; background: #000 url(img/v-rainbow.webp) calc(100% + 15vw) 50% / auto 100% no-repeat; }
+  .contact::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #000 30%, #0000 62%), linear-gradient(0deg, #000, #0000 26%), linear-gradient(180deg, #000, #0000 22%); }
+  .contact-logo { display: none; }
+  .contact h2 { font-size: clamp(48px, 5.6vw, 88px); max-width: 11ch; }
+  .contact .sub { font-size: 20px; color: #c4c4d0; }
+  .contact .actions { justify-content: flex-start; max-width: 640px; }
+  .contact .actions .btn:first-child { background: var(--grad); color: #05050a; border: 0; }
+}
+@media (min-width: 1001px) and (prefers-reduced-motion: reduce) { .rib { animation: none; } .ribs { overflow-x: auto; } }
+@media (min-width: 1001px) {
+  #cards .card:nth-child(1) img { object-position: 50% 6%; }
+  #cards .card:nth-child(4) img { object-position: 50% 12%; }
+  .contact .sub { max-width: 28ch; }
+  .contact .actions { max-width: 420px; }
+}
