@@ -59,18 +59,23 @@
   @keyframes rib { from { transform: translateX(0); } to { transform: translateX(calc(100vw - 100%)); } }
 
   /* 6. контакты: финальный кадр на весь экран */
-  .contact { min-height: 100vh; text-align: left; justify-items: start; align-content: center; border: 0; background: #000 url(img/v-rainbow.webp) calc(100% + 15vw) 50% / auto 100% no-repeat; }
-  .contact::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #000 30%, #0000 62%), linear-gradient(0deg, #000, #0000 26%), linear-gradient(180deg, #000, #0000 22%); }
+  .contact { min-height: 100vh; text-align: left; justify-items: start; align-content: center; border: 0; background: #000 url(img/v-rainbow-sharp.webp) right var(--pad) top calc(50% + 24px) / 46vw auto no-repeat; }
+  .contact::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #000 44%, #0000 47%); }
   .contact-logo { display: none; }
   .contact h2 { font-size: clamp(48px, 5.6vw, 88px); max-width: 11ch; }
   .contact .sub { font-size: 20px; color: #c4c4d0; }
-  .contact .actions { justify-content: flex-start; max-width: 640px; }
-  .contact .actions .btn:first-child { background: var(--grad); color: #05050a; border: 0; }
+  /* все кнопки одинаково яркие, ровным блоком */
+  .contact .actions { display: grid; grid-template-columns: 1fr 1fr; width: 420px; }
+  .contact .actions .btn { background: var(--grad); color: #05050a; border: 0; padding-inline: 12px; }
+  .contact .actions .btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .contact .actions .btn:hover { box-shadow: 0 0 34px #a35bff99, 0 0 12px #2fe6e088; }
+  .contact .socials { display: grid; grid-template-columns: repeat(3, 1fr); width: 420px; margin-top: 14px; }
+  .contact .socials a { width: auto; border: 0; border-radius: 99px; background: var(--grad); color: #05050a; }
+  .contact .socials a:hover { color: #05050a; box-shadow: 0 0 34px #a35bff99, 0 0 12px #2fe6e088; }
 }
 @media (min-width: 1001px) and (prefers-reduced-motion: reduce) { .rib { animation: none; } .ribs { overflow-x: auto; } }
 @media (min-width: 1001px) {
   #cards .card:nth-child(1) img { object-position: 50% 6%; }
   #cards .card:nth-child(4) img { object-position: 50% 12%; }
   .contact .sub { max-width: 28ch; }
-  .contact .actions { max-width: 420px; }
 }
